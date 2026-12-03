@@ -1,0 +1,13 @@
+{
+    "id": "de.tosox.block_bot_messages",
+    "version": "1.0.0",
+    "name": "Block Bot Messages",
+    "description": "Blocks private messages from bot accounts",
+    "author": "Tosox",
+    "website": "https://github.com/Tosox/wot-block-bot-messages",
+    "extra_files": [
+        { "src": "README.md", "dst": "README.md" },
+        { "src": "CHANGELOG.md", "dst": "CHANGELOG.md" },
+        { "src": "LICENSE", "dst": "LICENSE" }
+    ]
+}
